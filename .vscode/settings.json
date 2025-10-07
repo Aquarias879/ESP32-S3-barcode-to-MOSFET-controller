@@ -1,0 +1,34 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "c:\\Users\\admin\\esp\\v5.4.1\\esp-idf",
+  "idf.toolsPathWin": "C:\\Users\\admin\\.Espressif",
+  "idf.pythonInstallPath": "C:\\Users\\admin\\.Espressif\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.monitorPort": "COM10",
+  "idf.portWin": "COM10",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "clangd.path": "C:\\Users\\admin\\.Espressif\\tools\\esp-clang\\esp-18.1.2_20240912\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=C:\\Users\\admin\\.Espressif\\tools\\xtensa-esp-elf\\esp-14.2.0_20241119\\xtensa-esp-elf\\bin\\xtensa-esp32s3-elf-gcc.exe",
+    "--compile-commands-dir=c:\\Users\\admin\\hid\\build"
+  ],
+  "idf.flashType": "UART",
+  "files.associations": {
+    "hid_usage_mouse.h": "c",
+    "task.h": "c",
+    "string.h": "c",
+    "timers.h": "c",
+    "esp_spiffs.h": "c",
+    "unistd.h": "c",
+    "freertos.h": "c",
+    "usb_host.h": "c",
+    "hid_host.h": "c",
+    "hid_usage_keyboard.h": "c",
+    "esp_system.h": "c"
+  }
+}
